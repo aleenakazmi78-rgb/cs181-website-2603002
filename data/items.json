@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Trail 3",
+    "category": "Easy",
+    "distanceKm": 3km,
+    "image": "images/hero.jpg",
+    "description": "Write one sentence about this trail."
+  },
+  {
+    "name": "Trail 5",
+    "category": "Moderate",
+    "distanceKm": 6.6km,
+    "image": "images/hero.jpg",
+    "description": "Write one sentence about this trail."
+  },
+  {
+    "name": "Trail 6",
+    "category": "Hard",
+    "distanceKm": 7.2km,
+    "image": "images/hero.jpg",
+    "description": "Write one sentence about this trail."
+  },
+  {
+    "name": "Trail 4",
+    "category": "Easy",
+    "distanceKm": 6km,
+    "image": "images/hero.jpg",
+    "description": "Write one sentence about this trail."
+  },
+  {
+    "name": "Trail 5",
+    "category": "Moderate",
+    "distanceKm": 6.6km,
+    "image": "images/hero.jpg",
+    "description": "Write one sentence about this trail."
+  },
+  {
+    "name": "Trail 6",
+    "category": "Hard",
+    "distanceKm": 7.2km,
+    "image": "images/hero.jpg",
+    "description": "Write one sentence about this trail."
+  }
+]
