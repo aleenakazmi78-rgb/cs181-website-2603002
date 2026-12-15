@@ -246,3 +246,36 @@ main h2::before {
   color: var(--color-accent);
   font-size: 0.7em;
 }
+/* Responsive: tablet (600px and up) */
+@media (min-width: 600px) {
+  main {
+    padding: 1.5rem;
+  }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  nav {
+    margin-top: 0;
+  }
+
+  #trail-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Responsive: desktop (900px and up) */
+@media (min-width: 900px) {
+  main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem;
+  }
+
+  #trail-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
