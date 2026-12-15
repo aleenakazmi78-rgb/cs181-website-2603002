@@ -269,10 +269,30 @@ main h2::before {
 #filter-buttons button.active {
   background-color: var(--color-primary);
   color: var(--color-card);
-}
+} 
+
 
 /* Responsive: desktop (900px and up) */
-@media (min-width: 900px) {
+@media (min-width: 900px) {/* Mobile menu */
+.menu-toggle {
+  display: block;
+  margin-top: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--color-card);
+  border-radius: 6px;
+  background-color: transparent;
+  color: var(--color-card);
+  font-family: inherit;
+  cursor: pointer;
+}
+
+nav {
+  display: none;
+}
+
+nav.open {
+  display: flex;
+}
   main {
     max-width: 1100px;
     margin: 0 auto;

@@ -121,3 +121,13 @@ if (cardContainer !== null) {
     });
   });
 }
+// Mobile menu
+const menuToggle = document.getElementById("menu-toggle");
+const mainNav = document.getElementById("main-nav");
+
+if (menuToggle !== null && mainNav !== null) {
+  menuToggle.addEventListener("click", () => {
+    const isOpen = mainNav.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", isOpen);
+  });
+}
