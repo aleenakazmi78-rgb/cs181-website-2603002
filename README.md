@@ -1,4 +1,4 @@
-\# Margalla Hills Hiking Guide
+# Margalla Hills Hiking Guide
 
 
 
