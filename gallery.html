@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Margalla Hills Hiking Guide</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Trail Gallery</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section id="filters">
+      <h2>Find a Trail</h2>
+      <label for="search">Search trails</label>
+      <input type="text" id="search" placeholder="Type a trail name">
+      <div id="filter-buttons">
+        <button type="button" data-category="all">All</button>
+        <button type="button" data-category="Easy">Easy</button>
+        <button type="button" data-category="Moderate">Moderate</button>
+        <button type="button" data-category="Hard">Hard</button>
+      </div>
+    </section>
+
+    <section id="trails">
+      <h2>Trails</h2>
+      <div id="trail-cards"></div>
+    </section>
+  </main>
+  <footer>
+    <p>Margalla Hills Hiking Guide</p>
+  </footer>
+</body>
+</html>s
