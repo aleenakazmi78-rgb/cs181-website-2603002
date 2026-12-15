@@ -40,5 +40,52 @@
     "distanceKm": 7.2km ,
     "image": "images/hero.jpg",
     "description": "Write one sentence about this trail."
+}
+// Gallery: load trails from JSON and build cards
+const cardContainer = document.getElementById("trail-cards");
+let allTrails = [];
+
+const createCard = (trail) => {
+  const card = document.createElement("article");
+  card.classList.add("card");
+
+  const img = document.createElement("img");
+  img.src = trail.image;
+  img.alt = `${trail.name} trail in the Margalla Hills`;
+
+  const title = document.createElement("h3");
+  title.textContent = trail.name;
+
+  const details = document.createElement("p");
+  details.textContent = `${trail.category} | ${trail.distanceKm} km`;
+
+  const description = document.createElement("p");
+  description.textContent = trail.description;
+
+  card.append(img, title, details, description);
+  return card;
+};
+
+const renderCards = (trails) => {
+  cardContainer.textContent = "";
+  trails.forEach((trail) => {
+    cardContainer.append(createCard(trail));
+  });
+};
+
+const loadTrails = async () => {
+  try {
+    const response = await fetch("data/items.json");
+    if (response.ok === false) {
+      throw new Error(`Could not load trails (status ${response.status})`);
+    }
+    allTrails = await response.json();
+    renderCards(allTrails);
+  } catch (error) {
+    cardContainer.textContent = "Sorry, the trails could not be loaded.";
   }
-]
+};
+
+if (cardContainer !== null) {
+  loadTrails();
+}
