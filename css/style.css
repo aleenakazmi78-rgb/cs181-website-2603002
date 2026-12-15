@@ -266,6 +266,10 @@ main h2::before {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+#filter-buttons button.active {
+  background-color: var(--color-primary);
+  color: var(--color-card);
+}
 
 /* Responsive: desktop (900px and up) */
 @media (min-width: 900px) {

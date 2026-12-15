@@ -85,7 +85,39 @@ const loadTrails = async () => {
     cardContainer.textContent = "Sorry, the trails could not be loaded.";
   }
 };
+// Gallery: search and category filter
+const searchInput = document.getElementById("search");
+const filterButtons = document.querySelectorAll("#filter-buttons button");
+let selectedCategory = "all";
+
+const applyFilters = () => {
+  const searchText = searchInput.value.trim().toLowerCase();
+
+  const results = allTrails.filter((trail) => {
+    const matchesCategory =
+      selectedCategory === "all" || trail.category === selectedCategory;
+    const matchesSearch = trail.name.toLowerCase().includes(searchText);
+    return matchesCategory && matchesSearch;
+  });
+
+  if (results.length === 0) {
+    cardContainer.textContent = "No trails match your search.";
+  } else {
+    renderCards(results);
+  }
+};
 
 if (cardContainer !== null) {
   loadTrails();
+
+  searchInput.addEventListener("input", applyFilters);
+
+  filterButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      selectedCategory = button.dataset.category;
+      filterButtons.forEach((other) => other.classList.remove("active"));
+      button.classList.add("active");
+      applyFilters();
+    });
+  });
 }
