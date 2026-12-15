@@ -131,3 +131,37 @@ if (menuToggle !== null && mainNav !== null) {
     menuToggle.setAttribute("aria-expanded", isOpen);
   });
 }
+// Contact form validation
+const contactForm = document.getElementById("contact-form");
+const formMessage = document.getElementById("form-message");
+
+if (contactForm !== null) {
+  contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const message = document.getElementById("message").value.trim();
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    const errors = [];
+
+    if (name === "") {
+      errors.push("Please enter your name.");
+    }
+    if (emailPattern.test(email) === false) {
+      errors.push("Please enter a valid email address.");
+    }
+    if (message === "") {
+      errors.push("Please write a message.");
+    }
+
+    if (errors.length > 0) {
+      formMessage.className = "error";
+      formMessage.textContent = errors.join(" ");
+    } else {
+      formMessage.className = "success";
+      formMessage.textContent = `Thank you, ${name}! We will contact you soon.`;
+      contactForm.reset();
+    }
+  });
+}

@@ -246,6 +246,14 @@ main h2::before {
   color: var(--color-accent);
   font-size: 0.7em;
 }
+ /* Form messages */
+#form-message.error {
+  color: #b3261e;
+}
+
+#form-message.success {
+  color: var(--color-primary);
+}
 /* Responsive: tablet (600px and up) */
 @media (min-width: 600px) {
   main {
