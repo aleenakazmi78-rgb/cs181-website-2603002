@@ -254,6 +254,26 @@ main h2::before {
 #form-message.success {
   color: var(--color-primary);
 }
+/* Dark mode */
+body.dark {
+  --color-bg: #121a14;
+  --color-text: #e8efe8;
+  --color-primary: #6fbf84;
+  --color-accent: #e08a1e;
+  --color-card: #1d2a20;
+  --color-border: #34453a;
+}
+
+.theme-toggle {
+  margin-top: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--color-card);
+  border-radius: 6px;
+  background-color: transparent;
+  color: var(--color-card);
+  font-family: inherit;
+  cursor: pointer;
+}
 /* Responsive: tablet (600px and up) */
 @media (min-width: 600px) {
   main {
