@@ -178,3 +178,9 @@ if (themeToggle !== null) {
     localStorage.setItem("theme", isDark ? "dark" : "light");
   });
 }
+// Footer year
+const yearSpan = document.getElementById("year");
+
+if (yearSpan !== null) {
+  yearSpan.textContent = new Date().getFullYear();
+}
