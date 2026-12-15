@@ -163,3 +163,86 @@ nav a:focus {
 .card p::first-letter {
   font-weight: 600;
 }
+/* Forms */
+form div {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  max-width: 400px;
+  padding: 0.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  font-family: inherit;
+  background-color: var(--color-card);
+  color: var(--color-text);
+}
+
+input[type="email"] {
+  border-left: 4px solid var(--color-accent);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--color-primary);
+}
+
+button[type="submit"] {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--color-primary);
+  color: var(--color-card);
+  font-family: inherit;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  background-color: var(--color-accent);
+  color: var(--color-text);
+}
+
+#form-message {
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--color-card);
+}
+
+th,
+td {
+  padding: 0.6rem;
+  border: 1px solid var(--color-border);
+  text-align: left;
+}
+
+th {
+  background-color: var(--color-primary);
+  color: var(--color-card);
+}
+
+tbody tr:nth-child(even) {
+  background-color: var(--color-bg);
+}
+
+/* Section headings */
+main h2::before {
+  content: "\25B6\00a0";
+  color: var(--color-accent);
+  font-size: 0.7em;
+}
